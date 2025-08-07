@@ -17,5 +17,6 @@ current_money = 0
 for key in silent_auction_dictionary:
     if silent_auction_dictionary[key] > current_money:
         current_money = silent_auction_dictionary[key]
-        current_name += key
+        current_name = key
 print(f"The winner is {current_name} with {current_money}$")
+
