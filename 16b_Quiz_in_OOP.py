@@ -1,0 +1,28 @@
+question_data = [
+    {"text": "The sum of all the numbers on a roulette wheel is 666.", "answer": "True"},
+    {"text": "The French word to travel is 'Travail'.", "answer": "False"},
+    {"text": "Buzz Aldrin's mother's maiden name was 'Moon'.", "answer": "True"},
+    {"text": "You are allowed to sell your soul on eBay.", "answer": "False"},
+    {"text": "SCP-173 was the first SCP article written for the web-based collaborative fiction project known as the 'SCP Foundation'.", "answer": "True"},
+    {"text": "Pure water effectively conducts electricity.", "answer": "False"},
+    {"text": "The British organisation CAMRA stands for The Campaign for Real Ale.", "answer": "True"},
+    {"text": "The loudest animal is the African Elephant.", "answer": "False"},
+    {"text": "The vapor produced by e-cigarettes is actually water.", "answer": "False"},
+    {"text": "Haggis is traditionally ate on Burns Night.", "answer": "True"},
+    {"text": "Kraft 'Cheez Whiz' contains cheese culture, but doesn't actually contain cheese.", "answer": "True"},
+    {"text": "Coca-Cola's original colour was green.", "answer": "False"},
+    {"text": "Fast food restaurant chains Carl's Jr. and Hardee's are owned by the same company.", "answer": "True"},
+    {"text": "Google was originally called 'Backrub'.", "answer": "True"},
+    {"text": "The term 'Spam' came before the food product 'Spam'.", "answer": "False"},
+    {"text": "An eggplant is a vegetable.", "answer": "False"},
+    {"text": "The total surface area of a human lungs is the size of a football pitch.", "answer": "True"},
+    {"text": "The pickled gherkin was first added to hamburgers because a US health law required all fast-food to include a source of Vitamin C.", "answer": "False"},
+    {"text": "In London, UK, if you happen to die in the House of Parliament, you are entitled to a state funeral.", "answer": "False"},
+    {"text": "A slug's blood is green.", "answer": "True"},
+    {"text": "Francis Bacon died from a fatal case of pneumonia while he was attempting to preserve meat by stuffing a chicken with snow.", "answer": "True"},
+    {"text": "Approximately one quarter of human bones are in the feet.", "answer": "True"},
+    {"text": "Kissing someone for one minute burns about 2 calories.", "answer": "True"},
+    {"text": "The scientific name for the Southern Lights is Aurora Australis.", "answer": "True"},
+    {"text": "There are 86400 seconds in a day.", "answer": "True"}
+]
+
