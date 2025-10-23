@@ -11,4 +11,5 @@ for i in range(500):
     t.fd(20)
 
 screen = Screen()
+
 screen.exitonclick()
