@@ -1,17 +1,17 @@
-from turtle import Turtle,Screen,colormode
 import random
+import turtle as t
 random_list = [0,90,180,270]
-t = Turtle()
-t.speed(0)
-t.width(10)
+turtle = t.Turtle()
+turtle.speed(0)
+turtle.width(10)
+t.colormode(255)
 for i in range(500):
-    colormode(255)
-    t.color(random.randint(0,255),random.randint(0,255),random.randint(0,255))
-    t.setheading(random.choice(random_list))
-    t.fd(20)
+    turtle.color(random.randint(0,255),random.randint(0,255),random.randint(0,255))
+    turtle.setheading(random.choice(random_list))
+    turtle.fd(20)
 
-screen = Screen()
-
+screen = t.Screen()
 screen.exitonclick()
+
 
 
