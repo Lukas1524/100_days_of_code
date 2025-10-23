@@ -17,3 +17,4 @@ for i in range(200):
     turtle.setheading(coordinates)
 screen = t.Screen()
 screen.exitonclick()
+
