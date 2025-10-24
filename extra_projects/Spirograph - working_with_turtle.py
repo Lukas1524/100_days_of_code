@@ -10,12 +10,14 @@ def random_colour():
     random_color = (r,g,b)
     return random_color
 coordinates = 0
-for i in range(100):
+for i in range(50):
     turtle.color(random_colour())
     turtle.circle(100)
-    coordinates += 4
+    coordinates += 8
     turtle.setheading(coordinates)
 screen = t.Screen()
 screen.exitonclick()
+
+
 
 
