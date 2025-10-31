@@ -22,4 +22,5 @@ screen.onkey(key = 'w',fun=forward)
 screen.onkey(key = 'd',fun=turn_right)
 screen.onkey(key = 'a',fun=turn_left)
 screen.onkey(key = 'c',fun=clear_screen)
+
 screen.exitonclick()
