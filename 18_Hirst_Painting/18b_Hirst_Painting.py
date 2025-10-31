@@ -5,4 +5,5 @@ for colour in main_colours:
     r = colour.rgb.r
     g = colour.rgb.g
     b = colour.rgb.b
+
     colours.append((r,g,b))
