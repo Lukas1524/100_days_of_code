@@ -31,3 +31,4 @@ while is_race_on:
         random_number = random.randint(0,10)
         turtle.forward(random_number)
 screen.exitonclick()
+
