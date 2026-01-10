@@ -7,9 +7,7 @@ class Ball(Turtle):
         self.shapesize(1,1)
         self.setpos(0,0)
         self.penup()
-
-
-
+    
     def move(self,y_coordinates,x_coordinates):
         x = self.xcor() + x_coordinates
         y =  self.ycor() + y_coordinates
@@ -25,5 +23,6 @@ class Ball(Turtle):
     def check_collision_with_paddles(self,x_cor):
         x_cor = -10
         return x_cor
+
 
 
