@@ -9,8 +9,7 @@ class Score(Turtle):
         self.hideturtle()
         self.up()
         self.goto(0,260)
-
-
+    
     def write_score(self):
         self.clear()
         self.write(f'{self.left_score}   :   {self.right_score}',align = ALIGNMENT,move = False,font = ('Arial',30,'normal'))
@@ -33,3 +32,4 @@ class Score(Turtle):
             return False
         else:
             return True
+
