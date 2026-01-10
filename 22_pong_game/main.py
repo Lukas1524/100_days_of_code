@@ -46,7 +46,6 @@ while game_on:
     if ball.distance(r_paddle) < 50 and ball.xcor() > 330 :
         x_coord = -10
         time_movement = 0.03
-
     elif ball.distance(l_paddle) < 50 and ball.xcor() < -330:
         x_coord = 10
         time_movement = 0.03
@@ -59,6 +58,7 @@ while game_on:
         score.increase_right_score()
         time_movement = 0.1
     game_on = score.check_game_over()
+
 
 
 
