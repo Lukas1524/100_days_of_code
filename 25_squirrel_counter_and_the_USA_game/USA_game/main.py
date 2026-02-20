@@ -29,3 +29,4 @@ while len(states_entered) != 50:
 states_to_learn = [state for state in state_list if state not in states_entered]
 learn_these_american_states = pandas.DataFrame(states_to_learn)
 learn_these_american_states.to_csv('states_to_learn.csv')
+
