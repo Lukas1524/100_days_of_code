@@ -1,0 +1,30 @@
+h2 {
+    font-weight: normal;
+}
+img {
+    height: 200px;
+    width: 200px;
+}
+
+.right-align {
+    float: right;
+}
+
+.text-align {
+    text-align: right;
+}
+#red {
+    color:red;
+}
+#blue {
+    color:blue;
+}
+#orange {
+    color:orange;
+}
+#green {
+    color:green;
+}
+#yellow {
+    color:yellow;
+}
